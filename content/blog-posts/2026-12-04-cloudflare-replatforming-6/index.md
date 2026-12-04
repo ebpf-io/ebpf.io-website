@@ -59,7 +59,7 @@ With BPF socket dispatch (Tubular), services can use a small number of sockets b
 Each of the following replacements represents engineering hours saved on maintenance and debugging:
 
 | Legacy Solution | Operational Burden | eBPF Replacement |
-|---|---|---|
+| --- | --- | --- |
 | BIND_TO_PREFIX | Custom kernel patch requiring ongoing maintenance | BPF socket dispatch (upstream) |
 | TPROXY | Complex setup, difficult to maintain at scale | Tubular (sk_lookup) |
 | Tens of thousands of IP bindings | Massive socket overhead | Single socket with BPF dispatch |
