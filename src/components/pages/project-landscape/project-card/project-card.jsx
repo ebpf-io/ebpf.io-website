@@ -66,6 +66,7 @@ import rbpfLogo from './logos/rbpf.svg';
 import retinaLogo from './logos/retina.svg';
 import retisLogo from './logos/retis.png';
 import schedkitLogo from './logos/schedkit.svg';
+import shirudoLogo from './logos/shirudo.svg'
 import skywalkingLogo from './logos/skywalking.png';
 import sysinternalsLogo from './logos/sysinternals.svg';
 import tetragonLogo from './logos/tetragon.svg';
@@ -164,6 +165,7 @@ const logos = {
   retinaLogo,
   retisLogo,
   skywalkingLogo,
+  shirudoLogo,
   sysinternalsLogo,
   schedkitLogo,
   tetragonLogo,
