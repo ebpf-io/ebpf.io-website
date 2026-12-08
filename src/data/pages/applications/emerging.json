@@ -136,6 +136,24 @@
     "githubStars": 3704
   },
   {
+    "logoUrl": "https://github.com/shirudo-dev/shirudo",
+    "name": "shirudo",
+    "logoName": "shirudoLogo",
+    "title": "eBPF-based security platform",
+    "description": "Shirudo restricts eBPF program loads from userspace to signed loaders. Operators ship signed micropatches, called upatches, and verify a target's measured upatch state with TPM-signed evidence",
+    "urls": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/shirudo-dev/shirudo"
+      },
+      {
+        "label": "Website",
+        "url": "https://shirudo.dev/"
+      }
+    ],
+    "githubStars": 2831
+  },      
+  {
     "logoUrl": "https://github.com/iovisor/kubectl-trace",
     "name": "kubectl trace",
     "logoName": "kubectlTraceLogo",
