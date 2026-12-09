@@ -1,0 +1,119 @@
+import React from 'react';
+
+import Hero from 'components/pages/summit-2027/hero';
+import Hosts from 'components/pages/summit-2027/hosts';
+import Information from 'components/pages/summit-2027/information';
+import LastYear from 'components/pages/summit-2027/last-year';
+import Proposal from 'components/pages/summit-2027/proposal';
+import SummitLayout from 'components/pages/summit-2027/summit-layout';
+import SEO from 'components/shared/seo';
+import { navigation, splashEventId, slackUrl } from 'data/shared/summit-2027-navigation';
+
+const ogImage = '/images/social-preview-ebpf-summit-2027.jpg';
+
+const hero = {
+  date: 'January <strong>27</strong>, 2027',
+  title: 'eBPF Summit 2027',
+  tagline: 'Security Edition',
+  time: 'Free virtual event',
+  splashEventId,
+  description:
+    '<p>The eBPF Summit is back, and this year it’s all about security. Whether you’re new to eBPF or have been writing programs for years, join us for the free virtual conference on what eBPF makes possible: seeing what’s really happening on your systems, detecting threats at runtime, and enforcing policy right where attacks happen.</p>',
+  ctaButtons: [
+    {
+      title: 'Register here',
+      theme: 'orange',
+      isRegister: true,
+    },
+    {
+      title: 'Join Summit Slack',
+      url: slackUrl,
+      theme: 'gray',
+      iconName: 'slack',
+      target: '_blank',
+    },
+  ],
+};
+
+const proposal = {
+  title: 'Call for proposals: closed',
+  date1: 'CFP closed: <strong>November 24</strong>',
+  date2: 'Speaker notifications: <strong>December 18</strong>',
+};
+
+const hosts = {
+  title: 'Your eBPF Summit Hosts',
+  items: [
+    {
+      name: 'Liz Rice',
+      position: 'Chief of Open Source, Isovalent at Cisco',
+    },
+    {
+      name: 'Duffie Cooley',
+      position: 'Field CTO, Isovalent at Cisco',
+    },
+  ],
+};
+
+const lastYear = {
+  title: `Last year's summit`,
+  description:
+    'In 2025 the eBPF Summit became a global, async hackathon. People of every skill level built schedulers, profilers and frameworks with eBPF and Cilium, judged by maintainers and experts from across the community.',
+  link: {
+    url: '/summit-2025/',
+    title: 'Explore the 2025 projects',
+    target: '_self',
+  },
+  // Participants, projects and weeks from the 2025 recap:
+  // https://isovalent.com/blog/post/ebpf-summit-hackathon-edition-2025/
+  items: [
+    {
+      number: '549',
+      unit: 'Participants',
+      textColor: 'black',
+      numberColor: 'orange',
+    },
+    {
+      number: '42',
+      unit: 'Projects',
+      textColor: 'white',
+      numberColor: 'white',
+    },
+    {
+      number: '65',
+      unit: 'Countries',
+      textColor: 'white',
+      numberColor: 'orange',
+    },
+    {
+      number: '4',
+      unit: 'Weeks',
+      textColor: 'black',
+      numberColor: 'orange',
+    },
+  ],
+};
+
+const Summit2027 = () => (
+  <SummitLayout navigation={navigation} splashEventId={splashEventId}>
+    <Hero {...hero} />
+    <Proposal {...proposal} />
+    <Information />
+    <Hosts {...hosts} />
+    <LastYear {...lastYear} />
+  </SummitLayout>
+);
+
+// eslint-disable-next-line react/prop-types
+export const Head = ({ location: { pathname } }) => {
+  const pageMetadata = {
+    title: 'eBPF Summit 2027: Security Edition',
+    description:
+      'Register now for eBPF Summit 2027: Security Edition, January 27, 2027, a free virtual event on using eBPF to observe, detect and stop attacks on your systems.',
+    image: ogImage,
+    pathname,
+  };
+  return <SEO {...pageMetadata} />;
+};
+
+export default Summit2027;

@@ -729,8 +729,8 @@
     "logoUrl": "https://github.com/ccfos/huatuo",
     "name": "HUATUO",
     "logoName": "huatuoLogo",
-    "title": "eBPF for cloud native operating system observability",
-    "description": "HUATUO uses ftrace, kprobe, tracepoint, and eBPF for cloud native operating system observability focused on more refined metrics, runtime context events, and autotracing.",
+    "title": "eBPF-based observability for Linux kernel & AI Agent sandbox",
+    "description": "HUATUO uses ftrace, kprobes, tracepoints, and eBPF to provide OS observability for cloud-native environments through fine-grained metrics, runtime context events, automated tracing, and continuous profiling.",
     "urls": [
       {
         "label": "GitHub",
@@ -792,5 +792,31 @@
       }
     ],
     "githubStars": 1095
+    "logoUrl": "https://github.com/schedkit/schedctl",
+    "name": "schedkit",
+    "logoName": "schedkitLogo",
+    "title": "OCI-packaged eBPF sched_ext plug and play schedulers",
+    "description": "Both schedctl and sked (a Kubernetes controller) let users run OCI-packaged sched_ext schedulers. Schedkit just treats alternative schedulers as OCI artifacts allowing them to be packaged and shipped to any kind of setup, just like any other piece of software.",
+    "urls": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/schedkit/schedctl"
+      }
+    ],
+    "githubStars": 51
+  },
+  {
+    "logoUrl": "https://github.com/retis-org/retis",
+    "name": "Retis",
+    "logoName": "retisLogo",
+    "title": "Tracing packets in the Linux networking stack",
+    "description": "Retis traces packets as they travel through the Linux networking stack using eBPF probes, interfacing with control and data paths such as OVS and Netfilter. It offers advanced filtering and packet tracking, retrieves contextual metadata such as conntrack state, monitors dropped packets, reconstructs packet journeys, and can generate pcap files from collected packets, all without requiring compilation on the target.",
+    "urls": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/retis-org/retis"
+      }
+    ],
+    "githubStars": 543
   }
 ]
