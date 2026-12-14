@@ -86,24 +86,6 @@
     "githubStars": 4372
   },
   {
-    "logoUrl": "https://github.com/keyval-dev/odigos",
-    "name": "Odigos",
-    "logoName": "odigosLogo",
-    "title": "Zero-code distributed tracing via eBPF",
-    "description": "Odigos is a zero-code distributed tracing solution that uses eBPF to automatically instrument any application, including automatic context propagation. Traces are produced in OpenTelemetry format and can be delivered to any compatible backend.",
-    "urls": [
-      {
-        "label": "GitHub",
-        "url": "https://github.com/keyval-dev/odigos"
-      },
-      {
-        "label": "Website",
-        "url": "https://odigos.io"
-      }
-    ],
-    "githubStars": 3626
-  },
-  {
     "logoUrl": "https://github.com/cilium/pwru",
     "name": "pwru",
     "logoName": "pwruLogo",
@@ -583,7 +565,7 @@
     "logoUrl": "https://github.com/openshift/ingress-node-firewall",
     "name": "ingress-node-firewall",
     "logoName": "ingressNodeFirewallLogo",
-    "title": "Statless Ingress Node Firewall",
+    "title": "Stateless Ingress Node Firewall",
     "description": "The Ingress node firewall is orchestrated by a Kubernetes operator designed to provision stateless firewall rules at the node level. The stateless Ingress node firewall is achieved through the utilization of an eBPF XDP kernel plugin.",
     "urls": [
       {
