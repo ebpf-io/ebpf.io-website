@@ -50,7 +50,6 @@ import llvmLogo from './logos/llvm.svg';
 import loxiLBLogo from './logos/loxilb.png';
 import merbridgeLogo from './logos/merbridge.svg';
 import netobservLogo from './logos/netobserv.svg';
-import odigosLogo from './logos/odigos.svg';
 import otelLogo from './logos/opentelemetry.svg';
 import oryxLogo from './logos/oryx.svg';
 import parcaLogo from './logos/parca.svg';
@@ -149,7 +148,6 @@ const logos = {
   loxiLBLogo,
   merbridgeLogo,
   netobservLogo,
-  odigosLogo,
   oryxLogo,
   otelLogo,
   parcaLogo,
