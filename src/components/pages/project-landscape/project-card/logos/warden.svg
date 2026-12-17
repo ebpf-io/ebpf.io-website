@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" fill="none" role="img" aria-label="WARDEN">
+  <defs>
+    <!-- Anodized obsidian body gradient (exact 4x-scaled original W geometry) -->
+    <linearGradient id="wardenObsidian" x1="24" y1="24" x2="232" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22272F"/>
+      <stop offset="48%" stop-color="#13171D"/>
+      <stop offset="100%" stop-color="#0A0D12"/>
+    </linearGradient>
+
+    <linearGradient id="wardenLeftSheen" x1="24" y1="24" x2="104" y2="176" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#94A3B8" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#64748B" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#111418" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="wardenChevronFacet" x1="128" y1="136" x2="176" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#334155" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.05"/>
+    </linearGradient>
+
+    <linearGradient id="wardenRim" x1="24" y1="24" x2="232" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2E8F0" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#94A3B8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#475569" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <!-- Rich metallic 18k gold gradients for the faceted central core -->
+    <linearGradient id="goldBase" x1="104" y1="48" x2="152" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2CC66"/>
+      <stop offset="48%" stop-color="#D69E2E"/>
+      <stop offset="100%" stop-color="#976814"/>
+    </linearGradient>
+
+    <linearGradient id="goldTable" x1="114" y1="60" x2="142" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F9DF8B"/>
+      <stop offset="55%" stop-color="#DBA636"/>
+      <stop offset="100%" stop-color="#B8821B"/>
+    </linearGradient>
+
+    <clipPath id="wardenWClip">
+      <path d="M48 24 L84 24 L84 52 L64 72 L64 152 L88 176 L128 136 L168 176 L192 152 L192 72 L172 52 L172 24 L208 24 L232 48 L232 176 L176 232 L160 232 L128 200 L96 232 L80 232 L24 176 L24 48 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Main W mark -->
+  <g clip-path="url(#wardenWClip)">
+    <path
+      d="M48 24 L84 24 L84 52 L64 72 L64 152 L88 176 L128 136 L168 176 L192 152 L192 72 L172 52 L172 24 L208 24 L232 48 L232 176 L176 232 L160 232 L128 200 L96 232 L80 232 L24 176 L24 48 Z"
+      fill="url(#wardenObsidian)"
+    />
+    <path
+      d="M48 24 L84 24 L84 52 L64 72 L64 152 L88 176 L80 232 L24 176 L24 48 Z"
+      fill="url(#wardenLeftSheen)"
+    />
+    <path
+      d="M128 136 L168 176 L160 232 L128 200 Z"
+      fill="url(#wardenChevronFacet)"
+    />
+    <path
+      d="M48 24 L84 24 L84 52 L64 72 L64 152 L88 176 L128 136 L168 176 L192 152 L192 72 L172 52 L172 24 L208 24 L232 48 L232 176 L176 232 L160 232 L128 200 L96 232 L80 232 L24 176 L24 48 Z"
+      stroke="url(#wardenRim)"
+      stroke-width="3"
+    />
+  </g>
+
+  <!-- Precision-faceted metallic gold central core (exact original 6-point contour) -->
+  <g>
+    <!-- Base silhouette -->
+    <polygon points="128,48 152,72 152,88 128,112 104,88 104,72" fill="url(#goldBase)"/>
+
+    <!-- 6 angled perimeter bevel facets -->
+    <polygon points="128,48 128,60 114,74 104,72" fill="#FCE59D" fill-opacity="0.72"/>
+    <polygon points="128,48 152,72 142,74 128,60" fill="#ECC054" fill-opacity="0.48"/>
+    <polygon points="104,72 114,74 114,86 104,88" fill="#C79124" fill-opacity="0.34"/>
+    <polygon points="152,72 152,88 142,86 142,74" fill="#78500C" fill-opacity="0.44"/>
+    <polygon points="104,88 114,86 128,100 128,112" fill="#8A5D10" fill-opacity="0.40"/>
+    <polygon points="152,88 128,112 128,100 142,86" fill="#573906" fill-opacity="0.52"/>
+
+    <!-- Raised inner crystal table -->
+    <polygon points="128,60 142,74 142,86 128,100 114,86 114,74" fill="url(#goldTable)"/>
+    <!-- Crisp specular ridge along upper-left table edge -->
+    <polyline points="114,86 114,74 128,60 142,74" stroke="#FFF3C4" stroke-opacity="0.55" stroke-width="1.2" fill="none"/>
+    <!-- Subtle outer rim -->
+    <polygon points="128,48 152,72 152,88 128,112 104,88 104,72" stroke="#F7DC8C" stroke-opacity="0.32" stroke-width="1.2" fill="none"/>
+  </g>
+</svg>
