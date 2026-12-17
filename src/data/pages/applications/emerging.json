@@ -820,5 +820,19 @@
       }
     ],
     "githubStars": 543
+  },
+  {
+    "logoUrl": "https://github.com/SITorch/Warden",
+    "name": "Warden",
+    "logoName": "wardenLogo",
+    "title": "Linux runtime security and host detection agent in Rust and CO-RE eBPF",
+    "description": "Warden is an open-source (GPL-2.0-only) Linux host security and runtime detection agent built with Rust (Aya) and CO-RE eBPF. Running without a kernel module and in observe-only mode by default, it monitors process execution, file integrity and ransomware indicators (with optional BPF-LSM enforcement), rootkit and container-escape signals, and network activity with XDP-based IP blocking.",
+    "urls": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/SITorch/Warden"
+      }
+    ],
+    "githubStars": 6
   }
 ]
