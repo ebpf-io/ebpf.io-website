@@ -64,6 +64,7 @@ import qtapLogo from './logos/qpoint.png';
 import rbpfLogo from './logos/rbpf.svg';
 import retinaLogo from './logos/retina.svg';
 import retisLogo from './logos/retis.png';
+import wardenLogo from './logos/warden.svg';
 import schedkitLogo from './logos/schedkit.svg';
 import shirudoLogo from './logos/shirudo.svg'
 import skywalkingLogo from './logos/skywalking.png';
@@ -162,6 +163,7 @@ const logos = {
   rbpfLogo,
   retinaLogo,
   retisLogo,
+  wardenLogo,
   skywalkingLogo,
   shirudoLogo,
   sysinternalsLogo,
