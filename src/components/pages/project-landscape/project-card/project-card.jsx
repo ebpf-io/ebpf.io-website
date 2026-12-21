@@ -69,6 +69,7 @@ import shirudoLogo from './logos/shirudo.svg'
 import skywalkingLogo from './logos/skywalking.png';
 import sysinternalsLogo from './logos/sysinternals.svg';
 import tetragonLogo from './logos/tetragon.svg';
+import tlsXrayLogo from './logos/tls-xray.svg';
 import traceeLogo from './logos/tracee.svg';
 import trayceLogo from './logos/trayce.svg';
 import vc5Logo from './logos/vc5.svg';
@@ -167,6 +168,7 @@ const logos = {
   sysinternalsLogo,
   schedkitLogo,
   tetragonLogo,
+  tlsXrayLogo,
   traceeLogo,
   trayceLogo,
   vc5Logo,

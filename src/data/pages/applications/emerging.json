@@ -134,7 +134,7 @@
       }
     ],
     "githubStars": 2831
-  },      
+  },
   {
     "logoUrl": "https://github.com/iovisor/kubectl-trace",
     "name": "kubectl trace",
@@ -802,5 +802,19 @@
       }
     ],
     "githubStars": 543
+  },
+  {
+    "logoUrl": "https://github.com/ionix-labs/tls-xray",
+    "name": "tls-xray",
+    "logoName": "tlsXrayLogo",
+    "title": "Zero-plaintext runtime TLS/QUIC, PQC, and CycloneDX CBOM observability",
+    "description": "tls-xray is a single-binary Rust + CO-RE eBPF read-only probe that observes live TLS 1.2/1.3, QUIC/HTTP3, RFC 9849 ECH, post-quantum key exchange and silent downgrades, and CA/B SC-081v3 certificate compliance across Linux hosts and containers without hooking SSL_read/SSL_write, extracting session keys, or attaching Go uretprobes.",
+    "urls": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/ionix-labs/tls-xray"
+      }
+    ],
+    "githubStars": 0
   }
 ]

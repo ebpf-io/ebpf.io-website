@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="tls-xray logo">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#34d399" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="48" fill="url(#bgGrad)"/>
+  <path d="M128 34 L204 66 V126 C204 174 171 208 128 224 C85 208 52 174 52 126 V66 Z" fill="none" stroke="url(#shieldGrad)" stroke-width="11" stroke-linejoin="round"/>
+  <rect x="64" y="121" width="128" height="10" rx="5" fill="url(#beamGrad)"/>
+  <rect x="96" y="110" width="64" height="54" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="7"/>
+  <path d="M108 110 V94 A20 20 0 0 1 148 94 V110" fill="none" stroke="#34d399" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="128" cy="133" r="6" fill="#34d399"/>
+  <rect x="125" y="137" width="6" height="14" rx="3" fill="#34d399"/>
+</svg>
