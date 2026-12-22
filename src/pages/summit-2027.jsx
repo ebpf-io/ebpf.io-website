@@ -1,12 +1,13 @@
 import React from 'react';
 
+import Agenda from 'components/pages/summit-2027/agenda';
 import Hero from 'components/pages/summit-2027/hero';
 import Hosts from 'components/pages/summit-2027/hosts';
 import Information from 'components/pages/summit-2027/information';
 import LastYear from 'components/pages/summit-2027/last-year';
-import Proposal from 'components/pages/summit-2027/proposal';
 import SummitLayout from 'components/pages/summit-2027/summit-layout';
 import SEO from 'components/shared/seo';
+import agendaItems from 'data/shared/summit-2027-agenda';
 import { navigation, splashEventId, slackUrl } from 'data/shared/summit-2027-navigation';
 
 const ogImage = '/images/social-preview-ebpf-summit-2027.jpg';
@@ -35,10 +36,11 @@ const hero = {
   ],
 };
 
-const proposal = {
-  title: 'Call for proposals: closed',
-  date1: 'CFP closed: <strong>November 24</strong>',
-  date2: 'Speaker notifications: <strong>December 18</strong>',
+const agenda = {
+  title: 'Agenda',
+  description:
+    'Half a day of talks from the eBPF community on detecting, investigating and stopping attacks, from the kernel up.',
+  items: agendaItems,
 };
 
 const hosts = {
@@ -97,7 +99,7 @@ const lastYear = {
 const Summit2027 = () => (
   <SummitLayout navigation={navigation} splashEventId={splashEventId}>
     <Hero {...hero} />
-    <Proposal {...proposal} />
+    <Agenda {...agenda} />
     <Information />
     <Hosts {...hosts} />
     <LastYear {...lastYear} />

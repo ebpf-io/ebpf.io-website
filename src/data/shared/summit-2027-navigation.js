@@ -1,4 +1,5 @@
 export const navigation = [
+  { name: 'Agenda', href: '/summit-2027/#agenda' },
   { name: 'Information', href: '/summit-2027/#information' },
   { name: 'eBPF resources', href: '/resources' },
   { name: `Last year's summit`, href: `/summit-2027/#last-year-summit` },
