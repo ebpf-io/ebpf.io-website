@@ -79,7 +79,7 @@ const Agenda = ({ title, description, items }) => {
                       </time>
                     )}
                   </div>
-
+                  {/* eslint-disable-next-line no-nested-ternary */}
                   {isTalk ? (
                     <div className="flex flex-col items-start">
                       <span className="flex items-center gap-x-2 text-sm font-semibold uppercase leading-none tracking-wider">
