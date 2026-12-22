@@ -12,7 +12,7 @@ const useLocalTimeZone = () => {
 
   useEffect(() => {
     const { timeZone: visitorTimeZone } = Intl.DateTimeFormat().resolvedOptions();
-    const sample = '2027-01-27T17:00:00Z';
+    const sample = '2027-01-27T16:00:00Z';
     if (
       visitorTimeZone &&
       formatTime(sample, visitorTimeZone, true) !== formatTime(sample, EVENT_TIME_ZONE, true)
