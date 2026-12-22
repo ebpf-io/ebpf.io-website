@@ -80,7 +80,7 @@ const TalkModal = ({
           <CalendarIcon className="mr-1 h-5 w-5 text-primary-orange" />
           <span>January 27, 2027,</span>
           <time dateTime={startsAt}>
-            {formatTime(startsAt, EVENT_TIME_ZONE)}–{formatTime(endsAt, EVENT_TIME_ZONE)} UK time
+            {formatTime(startsAt, EVENT_TIME_ZONE)}–{formatTime(endsAt, EVENT_TIME_ZONE)} PST
           </time>
           {localTimeZone && (
             <span className="font-normal text-gray-50">

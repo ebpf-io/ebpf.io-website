@@ -22,7 +22,7 @@ export const photos = {
   'yunheng-liu': yunhengLiu,
 };
 
-export const EVENT_TIME_ZONE = 'Europe/London';
+export const EVENT_TIME_ZONE = 'America/Los_Angeles';
 
 export const typeLabels = {
   keynote: 'Keynote',

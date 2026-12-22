@@ -12,7 +12,7 @@ const useLocalTimeZone = () => {
 
   useEffect(() => {
     const { timeZone: visitorTimeZone } = Intl.DateTimeFormat().resolvedOptions();
-    const sample = '2027-01-27T09:00:00Z';
+    const sample = '2027-01-27T17:00:00Z';
     if (
       visitorTimeZone &&
       formatTime(sample, visitorTimeZone, true) !== formatTime(sample, EVENT_TIME_ZONE, true)
@@ -47,7 +47,7 @@ const Agenda = ({ title, description, items }) => {
           {description}
         </p>
         <p className="mt-3 text-center text-base leading-normal text-gray-40">
-          All times are UK time (GMT).
+          All times are Pacific time (PST).
           {localTimeZone && ' Times in your time zone are shown in grey.'}
         </p>
 
