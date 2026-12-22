@@ -1,7 +1,7 @@
 // Agenda for eBPF Summit 2027: Security Edition, from the "Run of Show" tab of the
 // organisers' planning sheet. Times are UK time; on January 27 that is GMT (UTC+0).
-// Rows with isHidden: true (unconfirmed keynotes and the break between them and the
-// first session) are kept so they can be switched on once speakers are announced.
+// Keynotes without speakers show as "To be announced" placeholders: add title,
+// speakers and description once confirmed. Set isHidden: true to hide a row.
 // photo is the file name (without .webp) in components/pages/summit-2027/agenda/images.
 
 const agenda = [
@@ -18,7 +18,6 @@ const agenda = [
     duration: 20,
     type: 'keynote',
     title: 'Keynote',
-    isHidden: true,
   },
   {
     startsAt: '2027-01-27T09:30:00Z',
@@ -26,7 +25,6 @@ const agenda = [
     duration: 20,
     type: 'keynote',
     title: 'Keynote',
-    isHidden: true,
   },
   {
     startsAt: '2027-01-27T09:50:00Z',
@@ -34,7 +32,6 @@ const agenda = [
     duration: 10,
     type: 'break',
     title: 'Break',
-    isHidden: true,
   },
   {
     startsAt: '2027-01-27T10:00:00Z',
@@ -229,7 +226,6 @@ const agenda = [
     duration: 20,
     type: 'keynote',
     title: 'Keynote',
-    isHidden: true,
   },
   {
     startsAt: '2027-01-27T12:35:00Z',
@@ -237,7 +233,6 @@ const agenda = [
     duration: 20,
     type: 'keynote',
     title: 'Keynote',
-    isHidden: true,
   },
   {
     startsAt: '2027-01-27T12:55:00Z',

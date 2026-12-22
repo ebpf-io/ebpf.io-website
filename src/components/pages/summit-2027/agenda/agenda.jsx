@@ -57,12 +57,14 @@ const Agenda = ({ title, description, items }) => {
             .map((item) => {
               const { startsAt, endsAt, duration, type, title: itemTitle, speakers } = item;
               const isTalk = Boolean(speakers?.length);
+              // A keynote slot without a speaker yet is shown as a placeholder
+              const isPlaceholder = type === 'keynote' && !isTalk;
 
               return (
                 <li
                   className={clsx(
                     'grid grid-cols-[160px_1fr] gap-x-8 border-t border-gray-90 last:border-b md:grid-cols-[120px_1fr] md:gap-x-5 sm:grid-cols-1',
-                    isTalk ? 'py-8 md:py-6' : 'py-5'
+                    isTalk || isPlaceholder ? 'py-8 md:py-6' : 'py-5'
                   )}
                   key={startsAt}
                 >
@@ -126,6 +128,30 @@ const Agenda = ({ title, description, items }) => {
                       >
                         Read abstract
                       </button>
+                    </div>
+                  ) : isPlaceholder ? (
+                    <div className="flex flex-col items-start">
+                      <span className="flex items-center gap-x-2 text-sm font-semibold uppercase leading-none tracking-wider">
+                        <span className="h-2 w-2 rounded-full bg-primary-orange" />
+                        {typeLabels[type]}
+                        <span className="font-normal normal-case tracking-normal text-gray-50">
+                          · {duration} min
+                        </span>
+                      </span>
+                      <span className="mt-3 text-2xl font-bold leading-snug text-gray-50 md:text-xl">
+                        To be announced
+                      </span>
+                      <div className="mt-4 flex items-center gap-x-3">
+                        <span
+                          className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border-2 border-dashed border-gray-80 text-xl font-bold text-gray-70"
+                          aria-hidden
+                        >
+                          ?
+                        </span>
+                        <span className="text-lg font-semibold leading-tight text-gray-50">
+                          Speaker to be announced
+                        </span>
+                      </div>
                     </div>
                   ) : (
                     <div className="flex items-center">
